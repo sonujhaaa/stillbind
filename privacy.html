@@ -49,16 +49,16 @@
 <p>Stillbind makes no network connections during normal reading. Information leaves your device only in these cases, each started by you:</p>
 <ul>
   <li><strong>Browser actions.</strong> When you choose Search, Define, Translate, Research or a similar action, Stillbind opens your browser with the selected text included in the web address, sent to the relevant external service. That service — and your browser, including its history — handle the information under their own privacy policies. The same web address may also appear in Stillbind’s local diagnostic log. Please check the text before using these actions.</li>
-  <li><strong>Optional online metadata enrichment (off by default).</strong> If you enable it, Stillbind may send a document’s ISBN to Open Library (run by the Internet Archive) to look up bibliographic information such as publisher or publication date. Only the ISBN is sent.</li>
+  <li><strong>Optional online metadata enrichment (off by default).</strong> If you enable it, Stillbind may send a document’s ISBN to Open Library (run by the Internet Archive) to look up bibliographic information such as publisher or publication date. The request includes the ISBN; Open Library and the network connection can also receive technical information such as your IP address.</li>
 </ul>
-<p><strong>AI features are not active in this release.</strong> There is no Stillbind account and no AI backend in use, so no document text is sent to any AI service. (Until such features exist, AI-style actions use the browser handoff described above.) If a future release activates AI features, this policy will be updated before activation to describe exactly what text is sent, to which service, and how to turn it off.</p>
+<p><strong>AI and browser actions.</strong> AI-style selection actions may open an external service in your browser with selected text in the address, as described above. That service may use AI to process the text. The app also contains an AI-backend integration which, if configured and used, can send the selected text to that backend. Review the selected text before using online actions.</p>
 
 <h2>What Stillbind does not do</h2>
 <ul>
   <li>No analytics, advertising, or tracking.</li>
   <li>No automatic upload of crash logs, telemetry, or your library.</li>
   <li>No automatic update checks.</li>
-  <li>No sale or sharing of personal information — Stillbind has no servers holding your data.</li>
+  <li>No sale of personal information by Stillbind. Information sent through external actions is handled by the relevant service under its own policy.</li>
 </ul>
 
 <h2>Platform diagnostics</h2>

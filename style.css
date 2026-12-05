@@ -102,3 +102,10 @@ footer.site {
 }
 a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .mark { flex: none; }
+
+.release-status { margin-top: 26px; padding: 16px 18px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); }
+.release-status p { margin: 6px 0 0; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 18px; }
+.gallery figure { margin: 0; }
+.gallery img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; }
+.gallery figcaption { margin-top: 6px; color: var(--muted); font-size: .9rem; }
