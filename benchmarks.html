@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benchmarks — Stillbind</title>
+<meta name="description" content="Dated, reproducible Stillbind benchmarks: PDF text parity vs MuPDF, reflow cold-solve times, and memory use. Method included.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="index.html">Stillbind</a>
+  <nav aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="benchmarks.html">Benchmarks</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="support.html">Support</a>
+    <a href="https://github.com/sonujhaaa/stillbind/releases">Releases</a>
+  </nav>
+</header>
+
+<main>
+<h1>Benchmarks</h1>
+<p class="lede">Measured 2026-12-05 at commit <code>26f98728</code> on the developer’s Windows machine, release builds. One warm-up run discarded; wall times are medians of ≥3 runs. Absolute times will differ on your hardware — the method is the point.</p>
+
+<h2>PDF text correctness (vs MuPDF 1.26.7 oracle)</h2>
+<p>Our text layer is compared page-by-page against MuPDF’s committed expectation (NFKC-normalized, whitespace-insensitive).</p>
+<table>
+<tr><th>Scope</th><th>Result</th><th>Meaning</th></tr>
+<tr><td>Head scope — first pages of 289 docs (489 pp)</td><td>73.4% exact-hash page pass; <strong>92.0% character-clean</strong></td><td>91 failing pages differ only in reading <em>order</em> (every character present); 39 pages (8.0%) have reader-visible character defects. This scope over-weights 1-page torture fixtures.</td></tr>
+<tr><td>Full scope — every page of on-disk docs (6,582 pp)</td><td><strong>95.24%</strong> pages match MuPDF char count exactly; <strong>99.92% char-count agreement</strong> (7,660 differing chars of 9,868,339)</td><td>Failures concentrate in 3 books (Semiconductor 197 pp, Grammar 63 pp, AI Foundations 20 pp). Only 21 of 289 docs have any failing page. Full scope checks counts only (the snapshot carries no per-page hashes).</td></tr>
+<tr><td>Page bails (blank/lost pages)</td><td><strong>0</strong></td><td><code>LAW-PDF-NO-PAGE-BAIL-001</code> passes over the corpus.</td></tr>
+</table>
+<p class="small">Tool: <code>pdf_diagnose --class-index</code> (head) and <code>LAW-PDF-TEXT-PARITY-001</code> with <code>STILLBIND_FULL_TEXT_PARITY=1</code> (full).</p>
+
+<h2>Reflow (EPUB) cold-solve times</h2>
+<p>Time to typeset every spine of a real book from cold, production build (<code>dp_probe</code>). “Sep baseline” is the frozen 2026-09-25 Tier-R measurement on the same books.</p>
+<table>
+<tr><th>Book</th><th>Units</th><th>Cold wall (now)</th><th>Sep baseline</th><th>Worst spine (now)</th><th>First spine</th></tr>
+<tr><td>Cognitive Psychology</td><td>384</td><td><strong>5.68 s</strong></td><td>17.5 s</td><td>~330 ms</td><td>~6 ms</td></tr>
+<tr><td>My Life and Work (Ford)</td><td>9</td><td><strong>1.62 s</strong></td><td>5.4 s</td><td>629 ms</td><td>~5 ms</td></tr>
+<tr><td>AI for Humans Vol. 2</td><td>17</td><td><strong>0.87 s</strong></td><td>2.7 s</td><td>~113 ms</td><td>~25 ms</td></tr>
+<tr><td>Until the End of Time</td><td>23</td><td>~8.0 s</td><td>14.3 s</td><td>~1.43 s</td><td>~410 ms</td></tr>
+<tr><td>Energy: A Human History</td><td>39</td><td>~9.7 s*</td><td>16.6 s</td><td>~1.9 s*</td><td>~340 ms*</td></tr>
+</table>
+<p class="small">*Energy runs degraded mid-session under machine contention; controlled-state runs (first two) shown. The heaviest single spines (~1.4–1.9 s) remain the known tail.</p>
+
+<h2>Memory (external sampler, release exe)</h2>
+<p>Measured with <code>mem_probe</code> watching the running app from outside the process.</p>
+<table>
+<tr><th>Scenario</th><th>Result</th></tr>
+<tr><td>Idle library (empty DB)</td><td>137 MB commit (median)</td></tr>
+<tr><td>Vital Dust (62 MB scanned PDF) — open / scroll</td><td>291 MB / 337 MB commit median; transient peak 611 MB, settles ~320 MB</td></tr>
+<tr><td>Semiconductor (24 MB PDF)</td><td>138–179 MB commit median</td></tr>
+<tr><td>Cognitive Psychology (EPUB) — steady reading</td><td>169–187 MB commit median</td></tr>
+</table>
+
+<h2>Size comparison</h2>
+<table>
+<tr><th>Reader</th><th>Download</th></tr>
+<tr><td>Stillbind (ZIP / MSIX)</td><td><strong>8.4 MB / 9.6 MB</strong></td></tr>
+<tr><td>SumatraPDF 3.6.1 installer</td><td>10.56 MB</td></tr>
+<tr><td>Acrobat Reader</td><td>426 MB</td></tr>
+<tr><td>Acrobat Pro</td><td>1.11 GB</td></tr>
+</table>
+
+<div class="warn">
+<p><strong>How to read these numbers:</strong> one developer machine, one corpus, dated snapshots — not a lab roundup. External competitor figures are vendor-published sizes, not head-to-head lab tests (none exists for 2026). Every Stillbind number above comes from tools in the repo (<code>dp_probe</code>, <code>mem_probe</code>, <code>pdf_diagnose</code>) run under the <code>perf-protocol</code>: release profile only, warm-up discarded, median of ≥3.</p>
+</div>
+</main>
+
+<footer class="site">
+  <p><a href="index.html">← Back to Stillbind home</a></p>
+</footer>
+</body>
+</html>

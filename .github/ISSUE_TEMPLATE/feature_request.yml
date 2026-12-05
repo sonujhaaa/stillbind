@@ -1,0 +1,24 @@
+name: Feature request
+description: Something Stillbind cannot do today that you need it to do.
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: "What are you trying to do that Stillbind makes impossible or painful today?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+      description: "What should happen instead? If another reader does it well, say how it works there."
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Current workaround (optional)
+      description: "What do you use today instead? This helps judge whether to build it."

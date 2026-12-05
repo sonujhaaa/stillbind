@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Benchmarks & known limitations
+    url: https://sonujhaaa.github.io/stillbind/benchmarks.html
+    about: Measured performance data and documented limitations — check before reporting slowness.
+  - name: Privacy policy
+    url: https://sonujhaaa.github.io/stillbind/privacy.html
+    about: What Stillbind stores locally and the only two situations where information leaves your device.

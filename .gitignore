@@ -1,0 +1,6 @@
+# Release binaries live in GitHub Releases, never in git.
+*.zip
+*.msix
+*.exe
+*.sha256
+dist/

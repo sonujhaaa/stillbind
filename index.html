@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stillbind — a fast, private document reader</title>
+<meta name="description" content="Stillbind is a native document reader for Windows. One fast, offline reader for PDF, EPUB, DOCX and more — no account, no uploads.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b6e4f'/%3E%3Ctext x='16' y='23' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="index.html">Stillbind</a>
+  <nav aria-label="Primary">
+    <a href="index.html">Home</a>
+    <a href="benchmarks.html">Benchmarks</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="support.html">Support</a>
+    <a href="https://github.com/sonujhaaa/stillbind/releases">Releases</a>
+  </nav>
+</header>
+
+<main>
+<h1>One fast, private reader for all your documents.</h1>
+<p class="lede">Stillbind reads PDF, EPUB, DOCX, ODT, RTF, FB2, HTML, Markdown, TXT, XPS and comics (CBZ/CB7) in a single native app. No account, no uploads, no tracking — it works offline, and your library never leaves your device.</p>
+
+<div class="cta">
+  <a class="btn" href="https://github.com/sonujhaaa/stillbind/releases/latest">Download for Windows</a>
+  <a class="btn secondary" href="benchmarks.html">See the benchmarks</a>
+</div>
+<p class="small">Windows 10 (1809+) or Windows 11, x64. Portable ZIP (8.4 MB download) or MSIX.</p>
+
+<div class="grid">
+  <div class="card">
+    <h3>Private by design</h3>
+    <p>Documents are referenced in place and never uploaded. The only network call in the shipped reader is an optional, off-by-default ISBN lookup. See the <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+  <div class="card">
+    <h3>One engine, two pipelines</h3>
+    <p>Fixed-layout pages (PDF/XPS/comics) render as a GPU display list — zoom without re-rendering. Reflowable books (EPUB and friends) use a Knuth–Plass typesetter over the same presentation pipeline.</p>
+  </div>
+  <div class="card">
+    <h3>Measured, not marketed</h3>
+    <p>Every performance claim is dated, reproducible, and published with its method — <a href="benchmarks.html">benchmarks</a> included. 99.92% char-count agreement with the MuPDF oracle across 6,582 corpus pages.</p>
+  </div>
+  <div class="card">
+    <h3>Library that watches itself</h3>
+    <p>Pick files manually, or add folders and new documents appear automatically. Reading progress, highlights and covers stay in a local database on your device.</p>
+  </div>
+  <div class="card">
+    <h3>Read aloud built in</h3>
+    <p>Operating-system text-to-speech with sentence highlighting and a transport bar (play/pause/next/previous), fully offline.</p>
+  </div>
+  <div class="card">
+    <h3>Tiny footprint</h3>
+    <p>8.4 MB download, 17.5 MB executable — versus 426 MB for Acrobat Reader. Idle library uses ~137 MB of memory.</p>
+  </div>
+</div>
+
+<h2>Honest limitations (today)</h2>
+<ul>
+  <li><strong>No in-document find yet</strong> — search currently covers your library metadata; in-page find is in development.</li>
+  <li><strong>Windows first.</strong> Android is in active development and not yet released; macOS/iOS/Linux are not yet shipped.</li>
+  <li><strong>No cloud sync.</strong> Progress and highlights live on this device only.</li>
+  <li>Direct downloads are not code-signed yet, so Windows SmartScreen may warn. Checksums (SHA-256) are published with every release; the Microsoft Store build is signed by Microsoft.</li>
+</ul>
+
+<h2>Downloads</h2>
+<p>All releases, including the portable ZIP, the MSIX package, checksums and build provenance, are on the <a href="https://github.com/sonujhaaa/stillbind/releases">Releases page</a>. Prefer the MSIX from the Microsoft Store once listed — it is signed and updates automatically.</p>
+
+<h2>Support</h2>
+<p>Bugs and feature requests: <a href="https://github.com/sonujhaaa/stillbind/issues">GitHub Issues</a> (please redact log paths first — see the <a href="support.html">support page</a>). Security reports: use GitHub’s private vulnerability reporting on this repository.</p>
+</main>
+
+<footer class="site">
+  <p>Stillbind is open source under the MIT license (site) — see the repository for details. Benchmarks measured 2026-12-05; methods on the <a href="benchmarks.html">benchmarks page</a>.</p>
+</footer>
+</body>
+</html>
