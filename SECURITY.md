@@ -6,7 +6,7 @@ Stillbind is maintained by one developer. This page covers the **shipped reader 
 
 Please do **not** open a public issue for a suspected security vulnerability.
 
-Use GitHub’s private vulnerability reporting on this repository (**Security → Report a vulnerability**). Reports go only to the maintainer. Please include:
+Email [sj9661788328@gmail.com](mailto:sj9661788328@gmail.com?subject=Stillbind%20security%20report) instead. Please include:
 
 - What happens, and what you expected
 - Steps to reproduce (a small crafted sample file is usually decisive)
