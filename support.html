@@ -37,9 +37,10 @@
 <tr><th>Data</th><th>Default location</th></tr>
 <tr><td>Library database (books, progress, highlights, covers)</td><td><code>%APPDATA%\Stillbind\stillbind.db</code> (or <code>$STILLBIND_HOME\stillbind.db</code> if that variable is set)</td></tr>
 <tr><td>Telemetry CSVs (<code>stillbind_telemetry.csv</code>, <code>stillbind_arena.csv</code>)</td><td>The same folder as the library database. Windows may redirect this location for Store installations.</td></tr>
+<tr><td>Crash and freeze diagnostics (<code>stillbind_crash.log</code>, <code>freeze_stall.log</code>)</td><td>The same folder as the library database, when created; Windows may redirect this location for Store installations.</td></tr>
 <tr><td>Diagnostic log output</td><td>Application log stream (stderr). Windows/Store diagnostic collection is separate and controlled by Windows settings.</td></tr>
 </table>
-<p>To remove local library data and diagnostics, close the app and delete the database and telemetry files above. This also deletes reading progress and highlights. Windows may keep additional app data until you uninstall the app.</p>
+<p>To remove local library data and diagnostics, close the app and delete the database and diagnostic files above. This also deletes reading progress and highlights. Windows may keep additional app data until you uninstall the app.</p>
 
 <h2>Reporting a security issue</h2>
 <p>Please do <strong>not</strong> open a public issue for a suspected security vulnerability. Use GitHub’s <strong>private vulnerability reporting</strong> on this repository (“Report a vulnerability” under the Security tab), which sends the report privately to the maintainer. Include steps to reproduce and the affected file type if you can; a small crafted sample file that triggers the issue is the most helpful thing you can provide.</p>
