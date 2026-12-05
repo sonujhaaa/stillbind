@@ -24,7 +24,7 @@
 
 <main>
 <h1>Privacy Policy</h1>
-<p class="small">Version 1.0 — effective 2026-12-05. This policy describes the current Windows release of Stillbind. If a future release changes how information is handled, this policy will be updated before those changes are enabled.</p>
+<p class="small">Version 1.1 — effective 2026-12-05. This policy describes the current Windows release of Stillbind. If a future release changes how information is handled, this policy will be updated before those changes are enabled.</p>
 
 <h2>What Stillbind is</h2>
 <p>Stillbind is a document reader for Windows. It needs no account and no sign-in, and it works fully offline.</p>
@@ -41,12 +41,12 @@
 <p>Stillbind stores the following locally on your device, including in its library database and diagnostic files:</p>
 <ul>
   <li>Your library: document locations and metadata, reading progress, highlights and notes, and cached book covers generated from your documents.</li>
-  <li>Diagnostic files: telemetry CSV files and log output. These may include document names, file paths, and web addresses opened through the app. They stay on your device and are never sent automatically.</li>
+  <li>Diagnostic files: telemetry CSV files and log output. These may include document names, file paths, and web addresses opened through the app. Stillbind does not automatically upload these files; Windows diagnostics are described below.</li>
 </ul>
 <p>Exact default locations are listed on the <a href="support.html">support page</a>.</p>
 
 <h2>When information leaves your device</h2>
-<p>Stillbind makes no network connections during normal reading. Information leaves your device only in these cases, each started by you:</p>
+<p>Stillbind makes no network connections during normal reading. Stillbind itself sends information from your device in the following cases, each started by you:</p>
 <ul>
   <li><strong>Browser actions.</strong> When you choose Search, Define, Translate, Research or a similar action, Stillbind opens your browser with the selected text included in the web address, sent to the relevant external service. That service — and your browser, including its history — handle the information under their own privacy policies. The same web address may also appear in Stillbind’s local diagnostic log. Please check the text before using these actions.</li>
   <li><strong>Optional online metadata enrichment (off by default).</strong> If you enable it, Stillbind may send a document’s ISBN to Open Library (run by the Internet Archive) to look up bibliographic information such as publisher or publication date. The request includes the ISBN; Open Library and the network connection can also receive technical information such as your IP address.</li>
@@ -62,7 +62,7 @@
 </ul>
 
 <h2>Platform diagnostics</h2>
-<p>Windows and the Microsoft Store may separately collect diagnostic information according to their own settings and policies. That collection is controlled by Windows and Store settings, not by Stillbind.</p>
+<p>Windows and the Microsoft Store may separately collect diagnostic information according to Microsoft&#39;s policies and your device settings. Microsoft may provide the developer aggregated information about app launches, crashes and hangs through Partner Center. Depending on Windows settings, optional crash diagnostics may include memory snapshots that unintentionally contain parts of documents or other personal data. Stillbind does not control this collection. You can review Windows diagnostic settings under Settings &gt; Privacy &amp; security &gt; Diagnostics &amp; feedback (the path may vary by Windows version). Learn more in <a href="https://learn.microsoft.com/windows/privacy/windows-diagnostic-data">Microsoft&#39;s documentation on Windows diagnostic data</a>.</p>
 
 <h2>Retention and deletion</h2>
 <p>Local data is kept until you delete it. To remove your local library data and diagnostics, close the app and delete the database and telemetry files (locations are on the <a href="support.html">support page</a>). Deleting the database also removes your library, reading progress, highlights and covers. Windows may retain additional app data until the app is uninstalled.</p>
