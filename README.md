@@ -26,7 +26,7 @@ From a machine with [GitHub CLI](https://cli.github.com) authenticated:
 pwsh -File tools/publish-release.ps1 -Version 1.0.0 -ArtifactsDir C:\path\to\dist
 ```
 
-This creates a **draft** release with the ZIP, MSIX, checksums and build info, so it can be reviewed before publishing. The website’s download buttons point at `releases/latest`.
+This creates a **draft** release with the ZIP, MSIX, checksums and build info, so it can be reviewed before publishing. While releases are prereleases, the website buttons link the current preview tag directly (GitHub’s `releases/latest` never resolves to a prerelease). After the first stable release, switch the two links in `index.html` (marked with a comment) to `releases/latest/download/<asset>` so future releases need no site edit.
 
 ## Website
 
