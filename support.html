@@ -36,7 +36,7 @@
 <h2>Where local data lives</h2>
 <table>
 <tr><th>Data</th><th>Default location</th></tr>
-<tr><td>Library database (books, progress, highlights, covers)</td><td><code>%LOCALAPPDATA%\Stillbind\stillbind.db</code> (or <code>$STILLBIND_HOME\stillbind.db</code>)</td></tr>
+<tr><td>Library database (books, progress, highlights, covers)</td><td><code>%APPDATA%\Stillbind\stillbind.db</code> (or <code>$STILLBIND_HOME\stillbind.db</code> if that variable is set)</td></tr>
 <tr><td>Telemetry CSVs (<code>stillbind_telemetry.csv</code>, <code>stillbind_arena.csv</code>)</td><td><code>$STILLBIND_HOME</code> if set, otherwise your system temp folder (<code>%TEMP%</code>)</td></tr>
 <tr><td>Diagnostic log output</td><td>Application log stream (stderr). Windows/Store diagnostic collection is separate and controlled by Windows settings.</td></tr>
 </table>

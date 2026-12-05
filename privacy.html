@@ -24,45 +24,58 @@
 
 <main>
 <h1>Privacy Policy</h1>
-<p class="small">Version 1.0 — effective 2026-12-05. This policy describes the current Windows release. If a future release changes how data is handled, this policy will be updated before that feature is enabled.</p>
+<p class="small">Version 1.0 — effective 2026-12-05. This policy describes the current Windows release of Stillbind. If a future release changes how information is handled, this policy will be updated before those changes are enabled.</p>
 
 <h2>What Stillbind is</h2>
-<p>Stillbind is a document reader for Windows. It reads documents only from locations you choose: files or folders you pick, drag onto the app, or open with the app, and folders you add as <strong>watched folders</strong>. Watched folders are scanned on your device when files change there. Your documents stay where they are — Stillbind does not copy your library into the cloud or upload it anywhere.</p>
+<p>Stillbind is a document reader for Windows. It needs no account and no sign-in, and it works fully offline.</p>
+
+<h2>How documents are added</h2>
+<p>You choose what Stillbind can access, in two ways:</p>
+<ul>
+  <li><strong>Manually:</strong> files or folders you pick, drag onto the app, or open with the app.</li>
+  <li><strong>Watched folders:</strong> folders you add to be watched. Stillbind scans those folders on your device — including subfolders — and notices when documents are added or changed there. Only folders you add are ever scanned.</li>
+</ul>
+<p>Your documents stay where they are. Stillbind does not copy your library into the app or upload it anywhere.</p>
 
 <h2>What is stored on your device</h2>
+<p>Stillbind stores the following only on your device, in a local database (by default under your user profile’s Stillbind data folder):</p>
 <ul>
-  <li>Library information, reading progress, highlights, and cached cover images, in a local database.</li>
-  <li>Diagnostic files (telemetry CSVs and logs) on your device. These may include document names, file paths, and web addresses opened through the app. They are <strong>never sent automatically</strong>.</li>
+  <li>Your library: document locations and metadata, reading progress, highlights and notes, and cached book covers generated from your documents.</li>
+  <li>Diagnostic files: telemetry CSV files and log output. These may include document names, file paths, and web addresses opened through the app. They stay on your device and are never sent automatically.</li>
 </ul>
-<p>Default locations: the database under your user profile’s Stillbind data folder (or <code>STILLBIND_HOME</code> if set); telemetry files under the same home folder, or your system temporary folder otherwise. See the <a href="support.html">support page</a> for exact paths.</p>
+<p>Exact default locations are listed on the <a href="support.html">support page</a>.</p>
 
 <h2>When information leaves your device</h2>
-<p>Stillbind makes no network connections during normal reading. Two exceptions, both initiated by you:</p>
+<p>Stillbind makes no network connections during normal reading. Information leaves your device only in these cases, each started by you:</p>
 <ul>
-  <li><strong>Browser actions.</strong> When you choose Search, Define, Translate, Research or a similar action, Stillbind opens your browser with the selected text in a web address sent to the relevant external service. That service and your browser handle the information under their own privacy policies, and the address may also appear in Stillbind’s local diagnostic log. Check the selected text before using these actions.</li>
-  <li><strong>Optional online metadata enrichment (off by default).</strong> If you enable it, Stillbind may send a document’s ISBN to Open Library to look up bibliographic information (such as publisher or date). Only the ISBN is sent.</li>
+  <li><strong>Browser actions.</strong> When you choose Search, Define, Translate, Research or a similar action, Stillbind opens your browser with the selected text included in the web address, sent to the relevant external service. That service — and your browser, including its history — handle the information under their own privacy policies. The same web address may also appear in Stillbind’s local diagnostic log. Please check the text before using these actions.</li>
+  <li><strong>Optional online metadata enrichment (off by default).</strong> If you enable it, Stillbind may send a document’s ISBN to Open Library (run by the Internet Archive) to look up bibliographic information such as publisher or publication date. Only the ISBN is sent.</li>
 </ul>
-<p><strong>AI features are not active in this release.</strong> There is no Stillbind account and no AI backend in use; AI-style actions use the browser handoff described above. If AI features are enabled in a future release, this policy will be updated first to describe exactly what is sent, to whom, and how to opt out.</p>
+<p><strong>AI features are not active in this release.</strong> There is no Stillbind account and no AI backend in use, so no document text is sent to any AI service. (Until such features exist, AI-style actions use the browser handoff described above.) If a future release activates AI features, this policy will be updated before activation to describe exactly what text is sent, to which service, and how to turn it off.</p>
 
 <h2>What Stillbind does not do</h2>
 <ul>
-  <li>No analytics, advertising, or tracking SDKs.</li>
-  <li>No automatic crash-log or telemetry uploads.</li>
-  <li>No account required; no profile is created on any server.</li>
+  <li>No analytics, advertising, or tracking.</li>
+  <li>No automatic upload of crash logs, telemetry, or your library.</li>
+  <li>No automatic update checks.</li>
+  <li>No sale or sharing of personal information — Stillbind has no servers holding your data.</li>
 </ul>
 
 <h2>Platform diagnostics</h2>
-<p>Windows and the Microsoft Store may separately collect diagnostic information according to their own settings and policies. That collection is controlled by Windows/Store settings, not by Stillbind.</p>
+<p>Windows and the Microsoft Store may separately collect diagnostic information according to their own settings and policies. That collection is controlled by Windows and Store settings, not by Stillbind.</p>
 
-<h2>Your control</h2>
-<p>You control which files and folders Stillbind accesses and whether to use browser actions or optional enrichment. To remove your local data, delete Stillbind’s local data folder (see the support page for paths) — this also removes reading progress and highlights. Review diagnostic files before sharing them, as they may contain sensitive information such as file paths, document names, or opened web addresses.</p>
+<h2>Retention and deletion</h2>
+<p>Local data is kept until you delete it. To remove everything Stillbind stores locally: close the app, delete the database folder and the telemetry files (exact paths on the <a href="support.html">support page</a>), and remove any watched folders you no longer want scanned. Deleting the database also removes your reading progress, highlights and covers. Because temporary diagnostic files may be cleaned up by Windows itself, their retention period is controlled by your system’s temporary-file settings.</p>
 
-<h2>Changes and questions</h2>
-<p>Policy changes will be published here with a new version number and effective date before they take effect for features already released. For privacy questions, see the <a href="support.html">support page</a> — please do not post private documents or unreviewed logs in public issues.</p>
+<h2>Changes to this policy</h2>
+<p>Changes are published on this page with a new version number and effective date. New data practices will not be enabled before the updated policy is published.</p>
+
+<h2>Questions</h2>
+<p>For privacy questions, see the <a href="support.html">support page</a>. GitHub issues are public — please do not post private documents, personal details, or unreviewed logs there. Security vulnerabilities can be reported privately through GitHub’s vulnerability reporting on this repository (see the support page).</p>
 </main>
 
 <footer class="site">
-  <p><a href="index.html">← Back to Stillbind home</a></p>
+  <p>Stillbind — <a href="index.html">Home</a> · <a href="support.html">Support</a> · <a href="https://github.com/sonujhaaa/stillbind/releases">Releases</a></p>
 </footer>
 </body>
 </html>
