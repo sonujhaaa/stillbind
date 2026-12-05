@@ -63,6 +63,7 @@ header.site nav a {
   margin-right: 18px;
 }
 header.site nav a:hover { color: var(--chrome-fg); }
+header.site nav a[aria-current="page"] { color: var(--chrome-fg); text-decoration: underline; text-underline-offset: 3px; }
 main {
   max-width: 860px;
   margin: 0 auto;
