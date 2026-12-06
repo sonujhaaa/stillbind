@@ -11,8 +11,12 @@
   --chrome-muted: #a7b0ba;
   --card: #f6f7f8;
   --border: #e2e6ea;
-  --btn-bg: #15171c;
+  --btn-bg: #1d5fd6;
   --btn-fg: #ffffff;
+  --btn-hover: #174db2;
+  --accent: #1d5fd6;
+  --accent-bg: #eef4ff;
+  --accent-border: #bfd4fa;
   --warn-bg: #f6f3ea;
 }
 @media (prefers-color-scheme: dark) {
@@ -22,8 +26,12 @@
     --muted: #9aa5b1;
     --card: #1d2129;
     --border: #2c313a;
-    --btn-bg: #ffffff;
-    --btn-fg: #15171c;
+    --btn-bg: #2563eb;
+    --btn-fg: #ffffff;
+    --btn-hover: #3b82f6;
+    --accent: #4c8bf5;
+    --accent-bg: rgba(76, 139, 245, 0.1);
+    --accent-border: rgba(76, 139, 245, 0.35);
     --warn-bg: #262418;
   }
 }
@@ -74,16 +82,19 @@ h2 { margin-top: 40px; font-size: 1.25rem; font-weight: 650; }
 .lede { font-size: 1.08rem; color: var(--muted); margin-top: 0; max-width: 62ch; }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0 6px; }
 .btn {
-  display: inline-block;
-  padding: 10px 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
   border-radius: 8px;
   background: var(--btn-bg);
   color: var(--btn-fg);
   font-weight: 600;
   text-decoration: none;
 }
-.btn.secondary { background: transparent; color: var(--fg); border: 1px solid var(--border); }
-.btn:hover { filter: brightness(1.15); }
+.btn.secondary { background: var(--bg); color: var(--accent); border: 1px solid var(--accent-border); }
+.btn:hover { background: var(--btn-hover); }
+.btn.secondary:hover { background: var(--card); border-color: var(--accent); }
 .small { color: var(--muted); font-size: 0.92rem; }
 ol.how { padding-left: 22px; }
 ol.how li { margin-bottom: 14px; max-width: 68ch; }
@@ -104,8 +115,28 @@ footer.site {
 a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .mark { flex: none; }
 
-.release-status { margin-top: 26px; padding: 16px 18px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); }
-.release-status p { margin: 6px 0 0; }
+.download-card {
+  margin-top: 26px;
+  padding: 20px 22px;
+  border: 1px solid var(--accent-border);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent-bg), var(--card) 65%);
+}
+.download-card .badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-border);
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+.download-card h2 { margin: 10px 0 0; font-size: 1.25rem; }
+.download-card .cta { margin: 14px 0 12px; }
+.download-card p { margin: 6px 0 0; }
+.download-card a:not(.btn) { color: var(--accent); font-weight: 500; }
 .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 18px; }
 .gallery figure { margin: 0; }
 .gallery img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; }

@@ -27,10 +27,10 @@ body:
       label: Document type
       options:
         - PDF
-        - EPUB
+        - EPUB / KEPUB
         - DOCX / ODT / RTF
-        - FB2 / TXT / HTML / Markdown
-        - XPS
+        - FB2 / FBZ / TXT / HTML / Markdown
+        - XPS / OXPS
         - CBZ / CB7 (comics)
         - Other / not document-specific
     validations:

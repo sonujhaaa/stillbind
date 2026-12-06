@@ -4,7 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support — Stillbind</title>
+<meta name="description" content="Stillbind support: contact details, GitHub Issues, local database and diagnostic file locations, and security reporting.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Support — Stillbind">
+<meta property="og:description" content="Stillbind support: contact details, GitHub Issues, local database and diagnostic file locations, and security reporting.">
+<meta property="og:url" content="https://sonujhaaa.github.io/stillbind/support.html">
+<link rel="canonical" href="https://sonujhaaa.github.io/stillbind/support.html">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%2315171C'/%3E%3Cpath fill='white' transform='translate(2.4 2.4) scale(0.8)' d='M4 4C2.89543 4 2 4.89543 2 6V18C2 19.1046 2.89543 20 4 20H10C10.7684 20 11.4692 19.7111 12 19.2361C12.5308 19.7111 13.2316 20 14 20H20C21.1046 20 22 19.1046 22 18V6C22 4.89543 21.1046 4 20 4H14C13.2316 4 12.5308 4.28885 12 4.7639C11.4692 4.28885 10.7684 4 10 4H4ZM11 7V17C11 17.5523 10.5523 18 10 18H4V6H10C10.5523 6 11 6.44772 11 7ZM13 17V7C13 6.44772 13.4477 6 14 6H20V18H14C13.4477 18 13 17.5523 13 17Z'/%3E%3C/svg%3E">
 </head>
 <body>
 <header class="site">
@@ -37,10 +44,10 @@
 <h2>Where local data lives</h2>
 <table>
 <tr><th>Data</th><th>Default location</th></tr>
-<tr><td>Library database (books, progress, highlights, covers)</td><td><code>%APPDATA%\Stillbind\stillbind.db</code> (or <code>$STILLBIND_HOME\stillbind.db</code> if that variable is set)</td></tr>
+<tr><td>Library database (books, progress, highlights, covers)</td><td><code>%APPDATA%\Stillbind\stillbind.db</code> (or <code>$STILLBIND_DB_PATH</code> / <code>$STILLBIND_HOME\stillbind.db</code> if set)</td></tr>
 <tr><td>Telemetry CSVs (<code>stillbind_telemetry.csv</code>, <code>stillbind_arena.csv</code>)</td><td>The same folder as the library database. Windows may redirect this location for Store installations.</td></tr>
 <tr><td>Crash and freeze diagnostics (<code>stillbind_crash.log</code>, <code>freeze_stall.log</code>)</td><td>The same folder as the library database, when created; Windows may redirect this location for Store installations.</td></tr>
-<tr><td>Diagnostic log output</td><td>Application log stream (stderr). Windows/Store diagnostic collection is separate and controlled by Windows settings.</td></tr>
+<tr><td>Diagnostic log output</td><td>Application log stream (stderr when launched from a terminal). Windows/Store diagnostic collection is separate and controlled by Windows settings.</td></tr>
 </table>
 <p>To remove local library data and diagnostics, close the app and delete the database and diagnostic files above. This also deletes reading progress and highlights. Windows may keep additional app data until you uninstall the app.</p>
 

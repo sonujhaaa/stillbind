@@ -5,7 +5,8 @@
 .DESCRIPTION
   Builds nothing. Takes an artifacts directory produced by the private
   Stillbind repo's packager (tools/package_windows.ps1 / package_msix.ps1),
-  which emits Stillbind-v<Version>-windows-x64.zip (+ .sha256) and
+  which emits Stillbind-v<Version>-windows-x64.exe (+ .sha256),
+  Stillbind-v<Version>-windows-x64.zip (+ .sha256), and optionally
   Stillbind-v<Version>.0-windows-x64.msix (+ .sha256), and uploads them to
   the v<Version> release in sonujhaaa/stillbind.
 
@@ -42,14 +43,14 @@ if (-not (Test-Path -LiteralPath $ArtifactsDir)) {
     throw "ArtifactsDir not found: $ArtifactsDir"
 }
 
-$patterns = @("*.zip", "*.zip.sha256", "*.msix", "*.msix.sha256")
+$patterns = @("*.exe", "*.exe.sha256", "*.zip", "*.zip.sha256", "*.msix", "*.msix.sha256")
 $files = foreach ($p in $patterns) {
     Get-ChildItem -LiteralPath $ArtifactsDir -Recurse -File -Filter $p -ErrorAction SilentlyContinue |
         Where-Object { $_.Name -like "Stillbind-*" }
 }
 $files = $files | Sort-Object FullName -Unique
 if (-not $files) {
-    throw "No Stillbind-*.zip / *.msix artifacts found under $ArtifactsDir"
+    throw "No Stillbind-*.exe / *.zip / *.msix artifacts found under $ArtifactsDir"
 }
 Write-Host "Artifacts to publish:"
 $files | ForEach-Object { Write-Host "  $($_.FullName) ($([math]::Round($_.Length / 1MB, 2)) MB)" }
@@ -65,7 +66,7 @@ $notesArgs = @()
 if ($NotesFile -and (Test-Path -LiteralPath $NotesFile)) {
     $notesArgs = @("--notes-file", $NotesFile)
 } else {
-    $notesArgs = @("--notes", "Stillbind $Version`n`nWindows x64. Portable ZIP and MSIX with SHA-256 checksums.`nDownloads are not code-signed yet (SmartScreen may warn); Microsoft Store builds are signed by Microsoft.")
+    $notesArgs = @("--notes", "Stillbind $Version`n`nWindows x64. Executable (.exe) and portable ZIP with SHA-256 checksums.`nDownloads are not code-signed yet (SmartScreen may warn); Microsoft Store builds are signed by Microsoft.")
 }
 
 $exists = gh release view $tag --repo $Repo 2>$null
