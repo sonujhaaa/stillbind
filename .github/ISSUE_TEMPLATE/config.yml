@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Known limitations
-    url: https://sonujhaaa.github.io/stillbind/
-    about: Current limitations (e.g. no find-in-page yet, Windows-first) are listed on the home page — check before reporting.
+  - name: Stillbind support
+    url: https://stillbind.github.io/support.html
+    about: Get help with files or contact Stillbind privately.
   - name: Privacy policy
-    url: https://sonujhaaa.github.io/stillbind/privacy.html
-    about: What Stillbind stores locally and the only two situations where information leaves your device.
+    url: https://stillbind.github.io/privacy.html
+    about: Learn how Stillbind handles documents and reading data.

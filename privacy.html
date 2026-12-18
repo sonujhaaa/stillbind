@@ -1,89 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Stillbind</title>
-<meta name="description" content="Stillbind privacy policy: offline document reading, local library storage, and user-initiated online actions.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Privacy Policy — Stillbind">
-<meta property="og:description" content="Stillbind privacy policy: offline document reading, local library storage, and user-initiated online actions.">
-<meta property="og:url" content="https://sonujhaaa.github.io/stillbind/privacy.html">
-<link rel="canonical" href="https://sonujhaaa.github.io/stillbind/privacy.html">
+<title>Stillbind privacy policy</title>
+<link rel="canonical" href="https://stillbind.github.io/privacy.html">
+<script>location.replace("https://stillbind.github.io/privacy.html" + location.search + location.hash)</script>
+<meta http-equiv="refresh" content="0;url=https://stillbind.github.io/privacy.html">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%2315171C'/%3E%3Cpath fill='white' transform='translate(2.4 2.4) scale(0.8)' d='M4 4C2.89543 4 2 4.89543 2 6V18C2 19.1046 2.89543 20 4 20H10C10.7684 20 11.4692 19.7111 12 19.2361C12.5308 19.7111 13.2316 20 14 20H20C21.1046 20 22 19.1046 22 18V6C22 4.89543 21.1046 4 20 4H14C13.2316 4 12.5308 4.28885 12 4.7639C11.4692 4.28885 10.7684 4 10 4H4ZM11 7V17C11 17.5523 10.5523 18 10 18H4V6H10C10.5523 6 11 6.44772 11 7ZM13 17V7C13 6.44772 13.4477 6 14 6H20V18H14C13.4477 18 13 17.5523 13 17Z'/%3E%3C/svg%3E">
 </head>
-<body>
-<header class="site">
-  <div class="row">
-    <a class="brand" href="./">
-      <svg class="mark" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffffff" d="M4 4C2.89543 4 2 4.89543 2 6V18C2 19.1046 2.89543 20 4 20H10C10.7684 20 11.4692 19.7111 12 19.2361C12.5308 19.7111 13.2316 20 14 20H20C21.1046 20 22 19.1046 22 18V6C22 4.89543 21.1046 4 20 4H14C13.2316 4 12.5308 4.28885 12 4.7639C11.4692 4.28885 10.7684 4 10 4H4ZM11 7V17C11 17.5523 10.5523 18 10 18H4V6H10C10.5523 6 11 6.44772 11 7ZM13 17V7C13 6.44772 13.4477 6 14 6H20V18H14C13.4477 18 13 17.5523 13 17Z"/></svg>
-      Stillbind
-    </a>
-    <nav aria-label="Primary">
-      <a href="./">Home</a>
-      <a href="./#formats">Formats</a>
-      <a href="privacy.html" aria-current="page">Privacy</a>
-      <a href="support.html">Support</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-<h1>Privacy Policy</h1>
-<p class="small">Version 1.2 — effective 2026-12-05. This policy describes the current Windows release of Stillbind. If a future release changes how information is handled, this policy will be updated before those changes are enabled.</p>
-
-<h2>What Stillbind is</h2>
-<p>Stillbind is a document reader for Windows. It needs no account and no sign-in, and it works fully offline.</p>
-
-<h2>How documents are added</h2>
-<p>You choose what Stillbind can access, in two ways:</p>
-<ul>
-  <li><strong>Manual import.</strong> Files or folders you pick, drag onto the app, or open with the app. Manual import accepts any document in a supported format that you choose — there are no extra quality filters on your manual picks beyond opening correctly.</li>
-  <li><strong>Auto Add.</strong> When you press the Auto Add button, Stillbind walks your standard document places on this device — Downloads, Documents, Desktop, OneDrive/iCloud folders if present, Books-type folders if present, folders you have picked before, and external drives — skipping system and application folders. On Windows no permission prompt is needed for this. To keep the library to genuinely readable documents, Auto Add imports only supported formats that pass basic checks: files that are too small to be documents, locked/DRM-protected, or structurally broken are skipped. After a scan, those places are watched so new documents appear automatically.</li>
-</ul>
-<p>Scanning happens entirely on your device. Your documents stay where they are — Stillbind does not copy your library into the app or upload it anywhere.</p>
-
-<h2>What is stored on your device</h2>
-<p>Stillbind stores the following locally on your device, including in its library database and diagnostic files:</p>
-<ul>
-  <li>Your library: document locations and metadata, reading progress, highlights and notes, and cached book covers generated from your documents.</li>
-  <li>Diagnostic files: telemetry CSV files and log output. These may include document names, file paths, and web addresses opened through the app. Stillbind does not automatically upload these files; Windows diagnostics are described below.</li>
-</ul>
-<p>Exact default locations are listed on the <a href="support.html">support page</a>.</p>
-
-<h2>When information leaves your device</h2>
-<p>Stillbind makes no network connections during normal reading. Stillbind itself sends information from your device in the following cases, each started by you:</p>
-<ul>
-  <li><strong>Browser actions.</strong> When you choose Search, Define, Translate, Research or a similar action, Stillbind opens your browser with the selected text included in the web address, sent to the relevant external service. That service — and your browser, including its history — handle the information under their own privacy policies. The same web address may also appear in Stillbind’s local diagnostic log. Please check the text before using these actions.</li>
-  <li><strong>Optional online metadata enrichment (off by default).</strong> If you enable it, Stillbind may send a document’s ISBN to Open Library (run by the Internet Archive) to look up bibliographic information such as publisher or publication date. The request includes the ISBN; Open Library and the network connection can also receive technical information such as your IP address.</li>
-</ul>
-<p><strong>AI and browser actions.</strong> AI-style selection actions may open an external service in your browser with selected text in the address, as described above. That service may use AI to process the text. The app also contains an AI-backend integration which, if configured and used, can send the selected text to that backend. Review the selected text before using online actions.</p>
-
-<h2>What Stillbind does not do</h2>
-<ul>
-  <li>No analytics, advertising, or tracking.</li>
-  <li>No automatic upload of crash logs, telemetry, or your library.</li>
-  <li>No automatic update checks.</li>
-  <li>No sale of personal information by Stillbind. Information sent through external actions is handled by the relevant service under its own policy.</li>
-</ul>
-
-<h2>Platform diagnostics</h2>
-<p>Windows and the Microsoft Store may separately collect diagnostic information according to Microsoft&#39;s policies and your device settings. Microsoft may provide the developer aggregated information about app launches, crashes and hangs through Partner Center. Depending on Windows settings, optional crash diagnostics may include memory snapshots that unintentionally contain parts of documents or other personal data. Stillbind does not control this collection. You can review Windows diagnostic settings under Settings &gt; Privacy &amp; security &gt; Diagnostics &amp; feedback (the path may vary by Windows version). Learn more in <a href="https://learn.microsoft.com/windows/privacy/windows-diagnostic-data">Microsoft&#39;s documentation on Windows diagnostic data</a>.</p>
-
-<h2>Retention and deletion</h2>
-<p>Local data is kept until you delete it. To remove your local library data and diagnostics, close the app and delete the database and telemetry files (locations are on the <a href="support.html">support page</a>). Deleting the database also removes your library, reading progress, highlights and covers. Windows may retain additional app data until the app is uninstalled.</p>
-
-<h2>Changes to this policy</h2>
-<p>Changes are published on this page with a new version number and effective date. New data practices will not be enabled before the updated policy is published.</p>
-
-<h2>Contact and support</h2>
-<p>If you email <a href="mailto:sj9661788328@gmail.com">sj9661788328@gmail.com</a>, the developer receives your email address and the information you include, and uses them to respond to your request and investigate the issue. Please do not send private documents, passwords, or unreviewed logs. You can request deletion of your support correspondence by email.</p>
-<p>GitHub issues and attachments are public. For suspected security vulnerabilities, contact the developer by email instead. See the <a href="support.html">support page</a> for more details.</p>
-</main>
-
-<footer class="site">
-  <p>Stillbind — <a href="./">Home</a> · <a href="support.html">Support</a></p>
-</footer>
-</body>
+<body><main><h1>Stillbind privacy policy has moved</h1><p><a href="https://stillbind.github.io/privacy.html">Continue to Stillbind privacy policy</a></p></main></body>
 </html>

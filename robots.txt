@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sonujhaaa.github.io/stillbind/sitemap.xml
+Sitemap: https://stillbind.github.io/sitemap.xml
