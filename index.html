@@ -3,108 +3,78 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stillbind — a document reader for Windows</title>
+<title>Stillbind – Free offline PDF and EPUB reader for Windows</title>
 <meta name="description" content="Stillbind is a native document reader for Windows. PDF, EPUB, DOCX, XPS, comics and more — works offline, no account, your library stays on your device.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Stillbind — a document reader for Windows">
+<meta property="og:title" content="Stillbind – Free offline PDF and EPUB reader for Windows">
 <meta property="og:description" content="PDF, EPUB, DOCX, XPS, comics and more in one native app. Works offline, no account, your library stays on your device.">
 <meta property="og:url" content="https://sonujhaaa.github.io/stillbind/">
-<meta property="og:image" content="https://sonujhaaa.github.io/stillbind/images/03-reader.webp">
+<meta property="og:image" content="https://sonujhaaa.github.io/stillbind/images/library.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://sonujhaaa.github.io/stillbind/">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%2315171C'/%3E%3Cpath fill='white' transform='translate(2.4 2.4) scale(0.8)' d='M4 4C2.89543 4 2 4.89543 2 6V18C2 19.1046 2.89543 20 4 20H10C10.7684 20 11.4692 19.7111 12 19.2361C12.5308 19.7111 13.2316 20 14 20H20C21.1046 20 22 19.1046 22 18V6C22 4.89543 21.1046 4 20 4H14C13.2316 4 12.5308 4.28885 12 4.7639C11.4692 4.28885 10.7684 4 10 4H4ZM11 7V17C11 17.5523 10.5523 18 10 18H4V6H10C10.5523 6 11 6.44772 11 7ZM13 17V7C13 6.44772 13.4477 6 14 6H20V18H14C13.4477 18 13 17.5523 13 17Z'/%3E%3C/svg%3E">
 </head>
-<body>
+<body class="home">
 <header class="site">
   <div class="row">
-    <a class="brand" href="index.html">
+    <a class="brand" href="./">
       <svg class="mark" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffffff" d="M4 4C2.89543 4 2 4.89543 2 6V18C2 19.1046 2.89543 20 4 20H10C10.7684 20 11.4692 19.7111 12 19.2361C12.5308 19.7111 13.2316 20 14 20H20C21.1046 20 22 19.1046 22 18V6C22 4.89543 21.1046 4 20 4H14C13.2316 4 12.5308 4.28885 12 4.7639C11.4692 4.28885 10.7684 4 10 4H4ZM11 7V17C11 17.5523 10.5523 18 10 18H4V6H10C10.5523 6 11 6.44772 11 7ZM13 17V7C13 6.44772 13.4477 6 14 6H20V18H14C13.4477 18 13 17.5523 13 17Z"/></svg>
       Stillbind
     </a>
     <nav aria-label="Primary">
-      <a href="index.html" aria-current="page">Home</a>
+      <a href="./#formats">Formats</a>
       <a href="privacy.html">Privacy</a>
       <a href="support.html">Support</a>
-      <a href="https://github.com/sonujhaaa/stillbind/releases">Releases</a>
     </nav>
   </div>
 </header>
 
 <main>
-<h1>A document reader for Windows.</h1>
-<p class="lede">Stillbind reads your PDF, EPUB, DOCX, XPS and comic files in one native app. It works offline, needs no account, and your library stays on your device.</p>
-
-<!-- Download links point at the current preview tag directly, because
-     /releases/latest never resolves to a prerelease. After the first STABLE
-     (non-prerelease) release is published, switch these download URLs to
-     https://github.com/sonujhaaa/stillbind/releases/latest/download/<asset>
-     and future releases then need no site edit. -->
-<section class="download-card" aria-label="Download Stillbind">
-  <span class="badge">Windows 10 / 11 (x64)</span>
-  <h2>Download Stillbind for Windows</h2>
-  <div class="cta">
-    <a class="btn" href="ms-windows-store://pdp/?ProductId=9P50WSQB2SSH">Get it from Microsoft Store</a>
-    <a class="btn" href="https://github.com/sonujhaaa/stillbind/releases/download/v1.0.0-preview/Stillbind-v1.0.0-windows-x64.exe">
-      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42l2.3 2.3V4a1 1 0 0 1 1-1ZM5 19a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H6a1 1 0 0 1-1-1Z"/></svg>
-      Download preview installer (.exe, 17.5 MB)
-    </a>
-    <a class="btn secondary" href="https://github.com/sonujhaaa/stillbind/releases/download/v1.0.0-preview/Stillbind-v1.0.0-windows-x64.zip">Preview portable ZIP (8.4 MB)</a>
-  </div>
-  <p class="small"><a href="https://apps.microsoft.com/detail/9P50WSQB2SSH">View Microsoft Store listing in your browser</a></p>
-  <p class="small links">
-    <a href="https://github.com/sonujhaaa/stillbind/releases/tag/v1.0.0-preview">Release notes</a> ·
-    <a href="https://github.com/sonujhaaa/stillbind/releases/download/v1.0.0-preview/Stillbind-v1.0.0-windows-x64.exe.sha256">EXE SHA-256</a> ·
-    <a href="https://github.com/sonujhaaa/stillbind/releases/download/v1.0.0-preview/Stillbind-v1.0.0-windows-x64.zip.sha256">ZIP SHA-256</a>
-  </p>
-  <p class="small">This preview is unsigned, so Windows SmartScreen may show a warning (click <em>More info → Run anyway</em>, or verify the SHA-256 checksum first). It does not yet send crash reports automatically.</p>
-</section>
-<h2>See Stillbind</h2>
-<div class="gallery">
-  <figure><a href="images/01-library.webp"><img src="images/01-library.webp" width="1200" height="800" decoding="async" fetchpriority="high" alt="Illustrative Stillbind library with fictional sample covers"></a><figcaption>Library with fictional covers. Edited illustration.</figcaption></figure>
-  <figure><a href="images/02-import.webp"><img src="images/02-import.webp" width="1200" height="804" decoding="async" alt="Stillbind's document import screen" loading="lazy"></a><figcaption>Add files or folders. Edited image.</figcaption></figure>
-  <figure><a href="images/03-reader.webp"><img src="images/03-reader.webp" width="1200" height="796" decoding="async" alt="Illustrative reader selection menu over sample text" loading="lazy"></a><figcaption>Reader selection menu with sample text. Edited illustration.</figcaption></figure>
-  <figure><a href="images/04-formats.webp"><img src="images/04-formats.webp" width="1200" height="675" decoding="async" alt="Graphic listing supported document extensions" loading="lazy"></a><figcaption>Supported file extensions. Format support can vary by document.</figcaption></figure>
-  <figure><a href="images/05-reader-options.webp"><img src="images/05-reader-options.webp" width="1200" height="803" decoding="async" alt="Reader settings showing themes, highlights and layout options" loading="lazy"></a><figcaption>Reader appearance and highlight settings.</figcaption></figure>
-</div>
-
-<h2>How Stillbind works</h2>
-<ol class="how">
-  <li>
-    <strong>You add documents — your way.</strong>
-    Pick files or folders yourself (any supported format), drag and drop them onto the app, or open them with the app. Or press <strong>Auto Add</strong>: Stillbind then walks your Downloads, Documents, Desktop, OneDrive and external drives and imports only readable documents — too-small, locked or broken files are skipped — and keeps watching those places for new ones. Your files stay where they are; the app only remembers where they are.
-  </li>
-  <li>
-    <strong>It reads them on your device.</strong>
-    Each file format has its own parser. Before reading, the app checks the file (type, size, integrity) and reads it into a common internal form — all locally, nothing is uploaded.
-  </li>
-  <li>
-    <strong>You read in one place.</strong>
-    Fixed-layout pages (PDF, XPS, comics) are drawn by your graphics hardware as text and vector shapes, so zooming is smooth and sharp at any size. Reflowable books (EPUB, DOCX, HTML and others) are typeset into pages by the same reading engine. Highlights, notes, bookmarks and read-aloud use the same text everywhere.
-  </li>
-  <li>
-    <strong>Your data stays yours.</strong>
-    Your library, reading progress, highlights and book covers live in a local database on this device. The app makes no network connections during reading. The only exceptions are actions you choose yourself — opening a web search for selected text in your browser, and an optional ISBN lookup that is off by default. Details are in the <a href="privacy.html">privacy policy</a>.
-  </li>
-</ol>
-
-<h2>Requirements and formats</h2>
-<table>
-  <tr><th>Windows</th><td>Windows 10 (version 1809 or later) or Windows 11, 64-bit</td></tr>
-  <tr><th>Formats</th><td>PDF, XPS / OXPS, CBZ, CB7 (comics) · EPUB / KEPUB, DOCX, ODT, RTF, FB2 / FBZ, HTML (HTM, XHTML), Markdown, TXT</td></tr>
-</table>
-
-<h2>Known limitations</h2>
-<ul>
-  <li>Search currently covers your library (titles and authors). Find-in-page is not available yet.</li>
-  <li>Android is in development; macOS, iOS and Linux are not yet supported.</li>
-  <li>There is no cloud sync — progress and highlights are stored on each device.</li>
-</ul>
-
-<h2>Support</h2>
-<p>Bugs and feature requests go to <a href="https://github.com/sonujhaaa/stillbind/issues">GitHub Issues</a>. Please read the <a href="support.html">support page</a> first — it explains where local data lives and how to redact logs before sharing them.</p>
+  <section class="hero" aria-labelledby="intro">
+    <div>
+      <h1 id="intro">Your books.<br>Your files.<br><em>One library.</em></h1>
+      <p class="lede">Read PDFs, EPUBs and comics offline on Windows. Stillbind keeps your files, highlights and reading progress on your PC. No account needed.</p>
+      <a class="btn" href="https://apps.microsoft.com/detail/9P50WSQB2SSH?cid=githubwebsite">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M0 0h9v9H0zm11 0h9v9h-9zM0 11h9v9H0zm11 0h9v9h-9z"/></svg>
+        Get it from Microsoft Store
+      </a>
+      <p class="small">Free for Windows 10 (1809+) and 11 · x64</p>
+    </div>
+    <div class="viewer" role="group" aria-label="Stillbind screenshots">
+      <input id="library" type="radio" name="view" checked>
+      <label for="library">Library</label>
+      <input id="reader" type="radio" name="view">
+      <label for="reader">Reader</label>
+      <div class="screen">
+        <img class="shelf" src="images/01-library.webp" alt="Stillbind library with a grid of sample covers (illustration)" fetchpriority="high">
+        <img class="book" src="images/reading.png" alt="The Island Letter displayed in the EPUB reader with large reflowable text">
+      </div>
+    </div>
+  </section>
+  <section id="formats" class="formats" aria-labelledby="format-title">
+    <div>
+      <h2 id="format-title">18 file extensions</h2>
+      <p>Keep the original layout of a PDF or comic. In an EPUB, resize the text and let it fit the window.</p>
+    </div>
+    <dl>
+      <div><dt>Fixed pages</dt><dd>PDF, XPS, OXPS</dd></div>
+      <div><dt>Ebooks</dt><dd>EPUB, KEPUB, FB2, FBZ</dd></div>
+      <div><dt>Comics</dt><dd>CBZ, CB7</dd></div>
+      <div><dt>Documents</dt><dd>DOCX, ODT, RTF</dd></div>
+      <div><dt>Web pages</dt><dd>HTML, HTM, XHTML, XHT</dd></div>
+      <div><dt>Text &amp; Markdown</dt><dd>TXT, MD</dd></div>
+    </dl>
+  </section>
+  <section class="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Reading with Stillbind</h2>
+    <div>
+      <details><summary>How do I add my books?</summary><p>Drag files into Stillbind or choose a folder. Your files stay where you put them. For a wider scan, choose Auto Add. See <a href="privacy.html">which folders it checks</a>.</p></details>
+      <details><summary>Can I read offline?</summary><p>Yes. Your library, progress and highlights stay on this PC. There’s no cloud sync. Optional ISBN lookup and web searches need a connection.</p></details>
+      <details><summary>What are the current limitations?</summary><p>Library search covers titles and authors. Searching inside a document is unavailable. Locked or DRM-protected books cannot be imported. Format support varies by file. <a href="support.html">Get help with a file</a>.</p></details>
+    </div>
+  </section>
 </main>
-
 <footer class="site">
   <p>Stillbind — <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></p>
 </footer>
