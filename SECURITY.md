@@ -19,5 +19,5 @@ Sample files that trigger crashes/hangs in document parsers are the highest-valu
 ## Scope notes
 
 - The reader works offline and sends no telemetry; anything that makes it contact a server unexpectedly is in scope.
-- Browser-handoff actions (Search/Define/Translate/Research) intentionally open your browser with selected text — that behavior is documented in the [privacy policy](https://sonujhaaa.github.io/stillbind/privacy.html) and is not a vulnerability.
+- Browser-handoff actions (Search/Define/Translate/Research) intentionally open your browser with selected text — that behavior is documented in the [privacy policy](https://stillbind.github.io/privacy.html) and is not a vulnerability.
 - Please do not test against systems you do not own, and do not include private documents in reports unless they are yours and contain nothing sensitive.
