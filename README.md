@@ -1,5 +1,5 @@
-# Stillbind
+# Stillbind has moved
 
-The official [Stillbind website](https://stillbind.github.io/) has moved. This repository keeps older links working.
+Visit [Stillbind](https://stillbind.github.io/) for Windows downloads, [support](https://stillbind.github.io/support.html) and the [privacy policy](https://stillbind.github.io/privacy.html).
 
-[Get Stillbind from Microsoft Store](https://apps.microsoft.com/detail/9P50WSQB2SSH?cid=githubreadme) · [Support](https://stillbind.github.io/support.html) · [Privacy](https://stillbind.github.io/privacy.html) · [Report an issue](https://github.com/stillbind/stillbind.github.io/issues/new/choose)
+This repository preserves existing links. Please [report issues in the current repository](https://github.com/stillbind/stillbind.github.io/issues/new/choose).

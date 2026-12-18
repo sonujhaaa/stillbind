@@ -1,8 +1,8 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
+  - name: Stillbind bug reports and feature requests
+    url: https://github.com/stillbind/stillbind.github.io/issues/new/choose
+    about: Open a new issue in the current repository.
   - name: Stillbind support
     url: https://stillbind.github.io/support.html
-    about: Get help with files or contact Stillbind privately.
-  - name: Privacy policy
-    url: https://stillbind.github.io/privacy.html
-    about: Learn how Stillbind handles documents and reading data.
+    about: Get help or contact Stillbind privately.
